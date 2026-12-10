@@ -1,7 +1,7 @@
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
-# Alpine 3.24 currently provides OpenSSH 10.3p1, package revision r2.
-# renovate: datasource=repology depName=alpine_3_24/openssh versioning=loose
-ARG OPENSSH_CLIENT_VERSION=10.3_p1-r2
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+# Alpine 3.25 currently provides OpenSSH 10.6p2, package revision r0.
+# renovate: datasource=repology depName=alpine_3_25/openssh versioning=loose
+ARG OPENSSH_CLIENT_VERSION=10.6_p2-r0
 RUN apk add --no-cache openssh-client=${OPENSSH_CLIENT_VERSION} && \
 printf 'BatchMode yes\n' >> /etc/ssh/ssh_config && \
 printf 'ServerAliveInterval 15\n' >> /etc/ssh/ssh_config && \
